@@ -1,0 +1,7 @@
+# Laptop tools (Python 3.10+)
+websocket-client
+opencv-python
+numpy
+pynput
+# Only needed for train_model.py and ai_server.py (CPU build is fine):
+torch
