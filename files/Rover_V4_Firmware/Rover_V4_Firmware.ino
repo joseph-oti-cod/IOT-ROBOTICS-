@@ -44,9 +44,9 @@
 // ---- Wi-Fi ----------------------------------------------------------
 #define USE_STA_MODE 0                    // 1 = join a router instead of making an AP
 const char* AP_SSID     = "ESP32-Rover";
-const char* AP_PASSWORD = "rover123"; //  THIS.
+const char* AP_PASSWORD = "rovertest"; //  THIS. link the rover to the internet
 const char* STA_SSID    = "hotspot";
-const char* STA_PASS    = "YourRouterPassword";
+const char* STA_PASS    = "Hotspot pass of your router";
 
 // ---- Pins: L298N (same as your working build) ----------------------
 #define PIN_IN1 27     // left  motor pair
